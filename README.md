@@ -1,15 +1,24 @@
 # Hi, I'm Zafran
 
-I study bioinformatics at IPB University. My comic reading list used to be dozens of open browser tabs.
+I use Python for backend development and biological data analysis. In machine learning, I'm especially interested in the errors that overall accuracy can hide.
 
-![A stack of browser tabs, a bookmark, and a comic open to a moonlit landscape.](assets/bookmark.svg)
+## [GenoPath](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01) · Genetic variant analysis
 
-Even then, I'd forget which chapter I was on. That's where [**qRub**](https://github.com/FDZ3006/qRub) started. It keeps my bookmarks and chapter numbers together across sites, so I can finally close those tabs.
+Our team built a web app for exploring genetic variants in sequencing data. As the backend developer, I used AI extensively during implementation.
 
-I planned the features, designed the reading flow and tested the app. AI generated all the code.
+- **Backend** · Worked on the PostgreSQL schema, [authentication and file uploads](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01/pull/11).
+- **Analysis** · Helped [integrate Nextflow with FastAPI](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01/pull/19) and added APIs for tracking jobs and browsing results.
+- **Integration** · Connected the React interface to the backend for [analysis history and result exports](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01/issues/13).
+- **UI and testing** · Helped refine the [analysis workspace](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01/issues/14) and fixed bugs found during testing.
 
-## Bioinformatics projects
+## [qRub](https://github.com/FDZ3006/qRub) · Comic library and reading tracker
 
-- [**GenoPath**](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01) is our team's web app for exploring genetic variants. I worked on [filters and pagination](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01/pull/17) for the results API with extensive AI assistance.
-- Our [**diabetic retinopathy study**](https://github.com/FDZ3006/mini-projek-ml-bioinformatika-kelompok-7) compared how often k-NN and a decision tree missed positive cases. I explored the data and helped interpret the retinal image features.
-- [**SeqFyre**](https://github.com/FDZ3006/SeqFyre) is my Python course project for comparing and plotting GC content across nucleotide sequences.
+qRub is a web and Windows app for organizing comics across reading sites. Readers can import bookmarks, track the last chapter they read for each series and resume reading on the original site.
+
+I planned the features, designed the interface and tested the app. AI generated all the code.
+
+## Data analysis
+
+**[Diabetic retinopathy study](https://github.com/FDZ3006/mini-projek-ml-bioinformatika-kelompok-7)** · I explored and interpreted retinal image features. Our team compared how often k-NN and a decision tree missed positive cases.
+
+**[SeqFyre](https://github.com/FDZ3006/SeqFyre)** · My Python course project compares GC content across nucleotide sequences and produces plots and CSV files.

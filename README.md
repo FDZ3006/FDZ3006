@@ -1,6 +1,6 @@
 # Hi, I'm Zafran
 
-I use Python for backend development and biological data analysis.
+I'm a bioinformatics undergraduate at IPB University. Most of my programming experience comes from academic and personal projects involving Python, data analysis, and machine learning.
 
 ## These are the project I've worked on so far:
 

@@ -1,10 +1,10 @@
 # Hi, I'm Zafran
 
-I use Python for backend development and biological data analysis. In machine learning, I'm especially interested in the errors that overall accuracy can hide.
+I use Python for backend development and biological data analysis.
 
 ## [GenoPath](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01) · Genetic variant analysis
 
-Our team built a web app for exploring genetic variants in sequencing data. As the backend developer, I used AI extensively during implementation.
+Our team built a web app for exploring genetic variants in sequencing data. As the backend developer for the team, I helped on these things:
 
 - **Backend** · Worked on the PostgreSQL schema, [authentication and file uploads](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01/pull/11).
 - **Analysis** · Helped [integrate Nextflow with FastAPI](https://github.com/Pembangunan-Perangkat-Lunak-BIF-IPB/kelompok-01/pull/19) and added APIs for tracking jobs and browsing results.
@@ -14,8 +14,6 @@ Our team built a web app for exploring genetic variants in sequencing data. As t
 ## [qRub](https://github.com/FDZ3006/qRub) · Comic library and reading tracker
 
 qRub is a web and Windows app for organizing comics across reading sites. Readers can import bookmarks, track the last chapter they read for each series and resume reading on the original site.
-
-I planned the features, designed the interface and tested the app. AI generated all the code.
 
 ## Data analysis
 
